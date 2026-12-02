@@ -4,7 +4,7 @@
 #
 #    pip-compile --extra=dev --output-file=dev-requirements.txt
 #
-astroid==4.0.3
+astroid==4.3.4
     # via pylint
 certifi==2026.10.19
     # via requests
